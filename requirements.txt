@@ -1,0 +1,8 @@
+opencv-python-headless
+numpy
+matplotlib
+pandas
+Pillow
+torch
+ultralytics
+paddleocr

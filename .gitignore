@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Colab / generated outputs
+output/
+anpr_output/
+plate_outputs*/
+*_output.zip
+reports/**/*.zip
+reports/manual_plate_outputs/
+
+# Local/private inputs and model weights
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
